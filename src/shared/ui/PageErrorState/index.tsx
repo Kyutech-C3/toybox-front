@@ -32,9 +32,7 @@ type PageErrorLinkAction = {
 };
 
 export type PageErrorAction =
-  | PageErrorAnchorAction
-  | PageErrorButtonAction
-  | PageErrorLinkAction;
+  PageErrorAnchorAction | PageErrorButtonAction | PageErrorLinkAction;
 export type PageErrorStateLayout = "page" | "section";
 
 type PageErrorStateProps = {
