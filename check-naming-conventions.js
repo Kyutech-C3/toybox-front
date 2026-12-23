@@ -1,5 +1,5 @@
-import * as ts from "typescript/unstable/ast";
-import { API } from "typescript/unstable/sync";
+import * as ts from "typescript/ast";
+import { API } from "typescript/sync";
 
 import { checkCssModules } from "./check-kebab-case.js";
 
@@ -294,7 +294,7 @@ const checkTypeScript = ({ fix = false } = {}) => {
   }
 
   const api = new API({ cwd: process.cwd() });
-  const snapshot = api.updateSnapshot({
+  const snapshot = api.createSnapshot({
     openProjects: [path.resolve("tsconfig.app.json")],
   });
   const project = snapshot.getProjects()[0];
