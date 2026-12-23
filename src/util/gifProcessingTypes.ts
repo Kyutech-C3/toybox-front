@@ -8,5 +8,4 @@ export type GifProcessingRequest = {
 };
 
 export type GifProcessingResponse =
-  | { type: "success"; buffer: ArrayBuffer }
-  | { type: "error" };
+  { type: "success"; buffer: ArrayBuffer } | { type: "error" };
